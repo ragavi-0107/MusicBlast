@@ -1,2 +1,1 @@
-# MusicBlast
-An interactive web animation project developed using HTML, CSS, and JavaScript. This project demonstrates creative animations and visual effects through simple web technologies, focusing on an engaging and interactive user experience.
+https://codepen.io/editor/Ragavi-the-animator/pen/01a241bc-c950-756c-96a6-55cce1420a7a
